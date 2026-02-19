@@ -69,6 +69,14 @@ export default function Page() {
           >
             Deploy to Vercel
           </a>
+          <a
+            href="https://vercel.com/templates/next.js/prisma-postgres-auth-starter"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-stone-400 underline hover:text-stone-200 transition-all"
+          >
+            Hello
+          </a>
         </div>
       </div>
     </div>
